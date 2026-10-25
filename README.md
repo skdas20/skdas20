@@ -2,13 +2,12 @@
 
 # Sumit Kumar Das
 
-<a href="https://developersumit.me">
+<a href="https://github.com/skdas20">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2800&pause=900&color=2F81F7&center=true&vCenter=true&width=760&lines=Software+engineer+%C2%B7+open+source+contributor;Code+merged+into+Node.js%2C+Spring+Boot+%26+Spring+Security;Full-stack+%C2%B7+agentic+AI+%C2%B7+security-minded" alt="Typing intro" />
 </a>
 
 <p>
-  <a href="https://developersumit.me"><img src="https://img.shields.io/badge/Portfolio-developersumit.me-111?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
-  <a href="https://www.linkedin.com/in/sumitkumardas-ai/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+    <a href="https://www.linkedin.com/in/sumitkumardas-ai/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:skdas5405@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
