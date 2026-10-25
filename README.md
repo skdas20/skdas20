@@ -3,7 +3,7 @@
 # Sumit Kumar Das
 
 <a href="https://github.com/skdas20">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2800&pause=900&color=2F81F7&center=true&vCenter=true&width=760&lines=Software+engineer+%C2%B7+open+source+contributor;Code+merged+into+Node.js%2C+Spring+Boot+%26+Spring+Security;Full-stack+%C2%B7+agentic+AI+%C2%B7+security-minded" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2800&pause=900&color=2F81F7&center=true&vCenter=true&width=760&lines=Software+engineer+%C2%B7+open+source+contributor;Code+merged+into+CPython%2C+Node.js%2C+Spring+Boot+%26+Ubuntu;Full-stack+%C2%B7+agentic+AI+%C2%B7+security-minded" alt="Typing intro" />
 </a>
 
 <p>
@@ -11,7 +11,7 @@
   <a href="mailto:skdas5405@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
-<img src="https://img.shields.io/badge/merged_upstream-Node.js_·_Spring_Boot_·_Spring_Security_·_Beckn_·_MONAI-2ea44f?style=flat-square" alt="Merged upstream"/>
+<img src="https://img.shields.io/badge/merged_upstream-CPython_·_Node.js_·_Spring_Boot_·_Spring_Security_·_Ubuntu_·_Beckn_·_MONAI-2ea44f?style=flat-square" alt="Merged upstream"/>
 <img src="https://komarev.com/ghpvc/?username=skdas20&style=flat-square&color=2F81F7&label=profile+views" alt="Profile views"/>
 
 </div>
@@ -37,6 +37,10 @@ I like problems where correctness matters: a regex that goes super-linear, a log
 
 <table>
 <tr>
+<td align="center" width="96"><a href="https://github.com/python/cpython/pull/156474"><img src="https://github.com/python.png" width="44" alt="CPython"/><br/><sub><b>CPython</b></sub></a></td>
+<td><a href="https://github.com/python/cpython/pull/156474"><code>#156474</code></a> interpreter: don't specialize <code>LOAD_ATTR_MODULE</code> for module subclasses, so data descriptors aren't bypassed (approved by Mark Shannon)</td>
+</tr>
+<tr>
 <td align="center" width="96"><a href="https://github.com/nodejs/node/pulls?q=is%3Apr+author%3Askdas20"><img src="https://github.com/nodejs.png" width="44" alt="Node.js"/><br/><sub><b>Node.js</b></sub></a></td>
 <td>
 <a href="https://github.com/nodejs/node/pull/61951"><code>#61951</code></a> esm: avoid a super-linear regex when parsing <code>data:</code> URL MIME types<br/>
@@ -46,11 +50,17 @@ I like problems where correctness matters: a regex that goes super-linear, a log
 </tr>
 <tr>
 <td align="center"><a href="https://github.com/spring-projects/spring-boot/pull/51156"><img src="https://github.com/spring-projects.png" width="44" alt="Spring"/><br/><sub><b>Spring Boot</b></sub></a></td>
-<td><a href="https://github.com/spring-projects/spring-boot/pull/51156"><code>#51156</code></a> Structured logging: a failed JSON encode no longer corrupts the next log event on the same thread (fix + regression tests)</td>
+<td><a href="https://github.com/spring-projects/spring-boot/pull/51156"><code>#51156</code></a> Structured logging: a failed JSON encode no longer corrupts the next log event on the same thread (fix + regression tests)<br/>
+<a href="https://github.com/spring-projects/spring-boot/pull/51372"><code>#51372</code></a> Support provided-scope libraries when extracting an executable war</td>
 </tr>
 <tr>
 <td align="center"><a href="https://github.com/spring-projects/spring-security/pull/19477"><img src="https://github.com/spring-projects.png" width="44" alt="Spring"/><br/><sub><b>Spring Security</b></sub></a></td>
 <td><a href="https://github.com/spring-projects/spring-security/pull/19477"><code>#19477</code></a> Differentiate <code>Forwarded</code> and <code>X-Forwarded-*</code> headers in the proxy docs</td>
+</tr>
+<tr>
+<td align="center"><a href="https://github.com/ubuntu/app-center/pull/2217"><img src="https://github.com/ubuntu.png" width="44" alt="Ubuntu"/><br/><sub><b>Ubuntu</b></sub></a></td>
+<td><a href="https://github.com/ubuntu/app-center/pull/2217"><code>app-center #2217</code></a> allow installing updates from local <code>.deb</code> files<br/>
+<a href="https://github.com/ubuntu/yaru.dart/pull/1100"><code>yaru.dart #1100</code></a> accessibility: avoid duplicate tab stops in toggle list tiles</td>
 </tr>
 <tr>
 <td align="center"><a href="https://github.com/beckn/beckn-onix/pull/895"><img src="https://github.com/beckn.png" width="44" alt="Beckn"/><br/><sub><b>Beckn ONIX</b></sub></a></td>
@@ -63,31 +73,41 @@ I like problems where correctness matters: a regex that goes super-linear, a log
 </table>
 
 <details>
-<summary><b>🕒 Currently in review</b>: Ubuntu, CPython, Go, VS Code, Fastify, Drizzle and more</summary>
+<summary><b>🕒 Currently in review</b>: Ubuntu, CPython, Go, VS Code, Fastify, Elastic and more</summary>
 <br/>
 
 | Project | Pull request |
 |---|---|
-| Ubuntu App Center | [#2192](https://github.com/ubuntu/app-center/pull/2192) show progress while the deb search loads · [#2217](https://github.com/ubuntu/app-center/pull/2217) install updates from local deb files |
-| Ubuntu Yaru (Flutter) | [#1100](https://github.com/ubuntu/yaru.dart/pull/1100) accessibility: avoid duplicate tab stops in toggle list tiles |
-| CPython | [#156474](https://github.com/python/cpython/pull/156474) don't specialize `LOAD_ATTR_MODULE` for module subclasses · [#156828](https://github.com/python/cpython/pull/156828) finalize the external-entity parser in `xml.sax` |
+| Ubuntu App Center | [#2192](https://github.com/ubuntu/app-center/pull/2192) show progress while the deb search loads |
+| CPython | [#156828](https://github.com/python/cpython/pull/156828) finalize the external-entity parser in `xml.sax` |
 | Go | [#81167](https://github.com/golang/go/pull/81167) crypto/ecdsa: add text marshaling for keys |
 | VS Code | [#297032](https://github.com/microsoft/vscode/pull/297032) SCM: allow wider diff decoration gutters |
 | Fastify | [#6526](https://github.com/fastify/fastify/pull/6526) types: `send()` accepts PromiseLike · [#6936](https://github.com/fastify/fastify/pull/6936) observe rejection of a dropped payload |
-| Drizzle ORM | [#6066](https://github.com/drizzle-team/drizzle-orm/pull/6066) regression test for an unrelated FK on a recreated table |
-| Spring Boot / Security | [#51372](https://github.com/spring-projects/spring-boot/pull/51372) · [#19552](https://github.com/spring-projects/spring-security/pull/19552) · [#19607](https://github.com/spring-projects/spring-security/pull/19607) |
-| Node.js · Git · Elastic · TypeScript site · pylint | [#62011](https://github.com/nodejs/node/pull/62011) · [git #2210](https://github.com/gitgitgadget/git/pull/2210) · [#422](https://github.com/elastic/elastic-transport-js/pull/422) · [#3514](https://github.com/microsoft/TypeScript-Website/pull/3514) · [#11190](https://github.com/pylint-dev/pylint/pull/11190) |
+| Spring Security | [#19552](https://github.com/spring-projects/spring-security/pull/19552) · [#19607](https://github.com/spring-projects/spring-security/pull/19607) |
+| Grafana k6 | [#6610](https://github.com/grafana/k6/pull/6610) report gzip finalization errors (approved) |
+| Node.js · Git · Elastic · TypeScript site · pylint | [#62011](https://github.com/nodejs/node/pull/62011) (approved) · [git #2210](https://github.com/gitgitgadget/git/pull/2210) · [#422](https://github.com/elastic/elastic-transport-js/pull/422) (approved) · [#3514](https://github.com/microsoft/TypeScript-Website/pull/3514) · [#11190](https://github.com/pylint-dev/pylint/pull/11190) |
 
 </details>
 
 ---
+
+### 🚀 Open-source projects
+
+| Project | What it is |
+|---|---|
+| [**exposure-check**](https://github.com/skdas20/exposure-check) | Is your site serving its `.env` to the internet? Zero-dependency CLI + GitHub Action that finds exposed `.env` files, `.git` folders, keys and backups after every deploy |
+| [**VaultX**](https://github.com/skdas20/VaultX) | Local-first encrypted secrets vault and SSH identity manager CLI in Rust (Argon2id + AES-256-GCM), 1.7k+ npm downloads |
+| [**PassiveCaptcha**](https://github.com/skdas20/PassiveCaptcha) | Invisible ML CAPTCHA: bot detection from mouse dynamics with an RF + XGBoost + LSTM ensemble and SHAP explanations |
+| [**Synapse**](https://github.com/skdas20/Synapse) · [live](https://synapse-av8e.onrender.com) | Plain-English idea → task plan, generated codebase and GitHub repo (FastAPI + Gemini), with community contributors |
+
+Contributions welcome: each repo has [`good first issue`s](https://github.com/search?q=user%3Askdas20+label%3A%22good+first+issue%22+state%3Aopen&type=issues).
 
 ### 🧩 Things I've built
 
 | Project | What it is | Stack |
 |---|---|---|
 | **WebMaster** | Agentic automation control plane that drives browser and Linux desktop actions over WebSockets, choosing between the accessibility tree, input synthesis and the shell per action for latency and token cost, with state verification and retries | WebSockets · agentic AI · Linux |
-| [**SkeoTrace**](https://github.com/skdas20/SkeoTrace) · [live](https://skeo-trace.vercel.app) | Blockchain-backed organic produce traceability with role-based access | TypeScript |
+| [**SkeoTrace**](https://github.com/skdas20/SkeoTrace) · [live](https://skeo-trace.vercel.app) | Farm-to-fork traceability with a tamper-evident hash-chain ledger, QR codes and role-based dashboards | TypeScript |
 | [**MeshGrid**](https://github.com/skdas20/MeshGrid) · [live](https://mesh-grid.vercel.app) | Multiplayer line-strategy game | JavaScript |
 | [**Audacity**](https://github.com/skdas20/Audacity) | Real-time voice cloning | Python |
 | [**Churn**](https://github.com/skdas20/Churn) | Explainable churn prediction with a SHAP dashboard | Python · XGBoost · Streamlit |
