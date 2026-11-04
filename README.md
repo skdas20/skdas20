@@ -11,7 +11,7 @@
   <a href="mailto:skdas5405@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
-<img src="https://img.shields.io/badge/merged_upstream-CPython_·_Node.js_·_Spring_Boot_·_Spring_Security_·_Ubuntu_·_Beckn_·_MONAI-2ea44f?style=flat-square" alt="Merged upstream"/>
+<img src="https://img.shields.io/badge/merged_upstream-CPython_·_Node.js_·_Spring_Boot_·_Spring_Security_·_Ubuntu_·_Grafana_k6_·_Beckn_·_MONAI-2ea44f?style=flat-square" alt="Merged upstream"/>
 <img src="https://komarev.com/ghpvc/?username=skdas20&style=flat-square&color=2F81F7&label=profile+views" alt="Profile views"/>
 
 </div>
@@ -63,6 +63,10 @@ I like problems where correctness matters: a regex that goes super-linear, a log
 <a href="https://github.com/ubuntu/yaru.dart/pull/1100"><code>yaru.dart #1100</code></a> accessibility: avoid duplicate tab stops in toggle list tiles</td>
 </tr>
 <tr>
+<td align="center"><a href="https://github.com/grafana/k6/pull/6610"><img src="https://github.com/grafana.png" width="44" alt="Grafana"/><br/><sub><b>Grafana k6</b></sub></a></td>
+<td><a href="https://github.com/grafana/k6/pull/6610"><code>#6610</code></a> outputs: report gzip finalization errors (e.g. disk full) instead of silently leaving an incomplete results file</td>
+</tr>
+<tr>
 <td align="center"><a href="https://github.com/beckn/beckn-onix/pull/895"><img src="https://github.com/beckn.png" width="44" alt="Beckn"/><br/><sub><b>Beckn ONIX</b></sub></a></td>
 <td><a href="https://github.com/beckn/beckn-onix/pull/895"><code>#895</code></a> vcvalidator: reject a Data Integrity proof with no <code>verificationMethod</code> (the open protocol behind ONDC)</td>
 </tr>
@@ -84,7 +88,6 @@ I like problems where correctness matters: a regex that goes super-linear, a log
 | VS Code | [#297032](https://github.com/microsoft/vscode/pull/297032) SCM: allow wider diff decoration gutters |
 | Fastify | [#6526](https://github.com/fastify/fastify/pull/6526) types: `send()` accepts PromiseLike · [#6936](https://github.com/fastify/fastify/pull/6936) observe rejection of a dropped payload |
 | Spring Security | [#19552](https://github.com/spring-projects/spring-security/pull/19552) · [#19607](https://github.com/spring-projects/spring-security/pull/19607) |
-| Grafana k6 | [#6610](https://github.com/grafana/k6/pull/6610) report gzip finalization errors (approved) |
 | Node.js · Git · Elastic · TypeScript site · pylint | [#62011](https://github.com/nodejs/node/pull/62011) (approved) · [git #2210](https://github.com/gitgitgadget/git/pull/2210) · [#422](https://github.com/elastic/elastic-transport-js/pull/422) (approved) · [#3514](https://github.com/microsoft/TypeScript-Website/pull/3514) · [#11190](https://github.com/pylint-dev/pylint/pull/11190) |
 
 </details>
