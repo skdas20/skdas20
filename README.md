@@ -38,7 +38,8 @@ I like problems where correctness matters: a regex that goes super-linear, a log
 <table>
 <tr>
 <td align="center" width="96"><a href="https://github.com/python/cpython/pull/156474"><img src="https://github.com/python.png" width="44" alt="CPython"/><br/><sub><b>CPython</b></sub></a></td>
-<td><a href="https://github.com/python/cpython/pull/156474"><code>#156474</code></a> interpreter: don't specialize <code>LOAD_ATTR_MODULE</code> for module subclasses, so data descriptors aren't bypassed (approved by Mark Shannon)</td>
+<td><a href="https://github.com/python/cpython/pull/156474"><code>#156474</code></a> interpreter: don't specialize <code>LOAD_ATTR_MODULE</code> for module subclasses, so data descriptors aren't bypassed (approved by Mark Shannon)<br/>
+<a href="https://github.com/python/cpython/pull/160733"><code>#160733</code></a> C API: define <code>_Py_STDC_VERSION</code> in <code>pyport.h</code> so the C11/C23 code paths are actually used (merged by Victor Stinner, backported to 3.15)</td>
 </tr>
 <tr>
 <td align="center" width="96"><a href="https://github.com/nodejs/node/pulls?q=is%3Apr+author%3Askdas20"><img src="https://github.com/nodejs.png" width="44" alt="Node.js"/><br/><sub><b>Node.js</b></sub></a></td>
@@ -87,7 +88,7 @@ I like problems where correctness matters: a regex that goes super-linear, a log
 | Project | Pull request |
 |---|---|
 | Ubuntu App Center | [#2192](https://github.com/ubuntu/app-center/pull/2192) show progress while the deb search loads |
-| Snapcraft | [#6563](https://github.com/canonical/snapcraft/pull/6563) desktop extensions no longer pull in gcc and make |
+| Canonical (Snapcraft · craft-parts · craft-application) | [#6563](https://github.com/canonical/snapcraft/pull/6563) desktop extensions no longer pull in gcc and make · [#1837](https://github.com/canonical/craft-parts/pull/1837) report chisel output when cutting slices fails · [#1268](https://github.com/canonical/craft-application/pull/1268) craft-cli 3.5 |
 | CPython | [#156828](https://github.com/python/cpython/pull/156828) finalize the external-entity parser in `xml.sax` |
 | Go | [#81167](https://github.com/golang/go/pull/81167) crypto/ecdsa: add text marshaling for keys |
 | VS Code | [#297032](https://github.com/microsoft/vscode/pull/297032) SCM: allow wider diff decoration gutters |
