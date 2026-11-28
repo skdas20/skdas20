@@ -92,7 +92,7 @@ I like problems where correctness matters: a regex that goes super-linear, a log
 | Project | Pull request |
 |---|---|
 | Ubuntu App Center | [#2192](https://github.com/ubuntu/app-center/pull/2192) show progress while the deb search loads |
-| Canonical (Snapcraft · craft-parts · craft-application) | [#6563](https://github.com/canonical/snapcraft/pull/6563) desktop extensions no longer pull in gcc and make · [#1837](https://github.com/canonical/craft-parts/pull/1837) report chisel output when cutting slices fails · [#1286](https://github.com/canonical/craft-application/pull/1286) adopt CraftCommandError · [charmcraft #2998](https://github.com/canonical/charmcraft/pull/2998) craft-cli 3.5 |
+| Canonical (Snapcraft · craft-parts · craft-application) | [#6563](https://github.com/canonical/snapcraft/pull/6563) desktop extensions no longer pull in gcc and make · [#1837](https://github.com/canonical/craft-parts/pull/1837) report chisel output when cutting slices fails · [#1286](https://github.com/canonical/craft-application/pull/1286) adopt CraftCommandError · [#1289](https://github.com/canonical/craft-application/pull/1289) public `get_completion_data()` · [charmcraft #2998](https://github.com/canonical/charmcraft/pull/2998) craft-cli 3.5 |
 | CPython | [#162497](https://github.com/python/cpython/pull/162497) accept a list of signals in `_pydecimal.localcontext()` · [#156828](https://github.com/python/cpython/pull/156828) finalize the external-entity parser in `xml.sax` |
 | Go | [#81167](https://github.com/golang/go/pull/81167) crypto/ecdsa: add text marshaling for keys |
 | VS Code | [#297032](https://github.com/microsoft/vscode/pull/297032) SCM: allow wider diff decoration gutters |
