@@ -128,6 +128,7 @@ Contributions welcome: each repo has [`good first issue`s](https://github.com/se
 - [Claim-Source Ledger](https://github.com/skdas20/claim-source-ledger) - Track claims, source passages, and human review status. [Live demo](https://skdas20.github.io/claim-source-ledger/)
 - [Job Application Evidence Kit](https://github.com/skdas20/job-application-evidence-kit) - Map job requirements to real evidence and spot gaps. [Live demo](https://skdas20.github.io/job-application-evidence-kit/)
 - [README Anchor Checker](https://github.com/skdas20/readme-anchor-checker) - Check same-page links in GitHub Markdown and find anchors that have no matching heading. [Live demo](https://skdas20.github.io/readme-anchor-checker/)
+- [CSV Schema Inspector](https://github.com/skdas20/csv-schema-inspector) - Inspect CSV headers, row widths, missing values, and probable column types in your browser. [Live demo](https://skdas20.github.io/csv-schema-inspector/)
 
 ### 🧩 Things I've built
 
