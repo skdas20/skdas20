@@ -121,6 +121,7 @@ Contributions welcome: each repo has [`good first issue`s](https://github.com/se
 - [Quant Research Starter](https://github.com/skdas20/quant-research-starter) - Python backtests, a local NSE loader, and risk notebooks. [Live demo](https://skdas20.github.io/quant-research-starter/)
 - [FastAPI RAG Starter](https://github.com/skdas20/fastapi-rag-starter) - local retrieval, source citations, and pluggable providers. [Live demo](https://skdas20.github.io/fastapi-rag-starter/)
 - [GitHub Profile README Kit](https://github.com/skdas20/github-profile-readme-kit) - four copyable Markdown layouts. [Live gallery](https://skdas20.github.io/github-profile-readme-kit/)
+- [Hackathon Demo Kit](https://github.com/skdas20/hackathon-demo-kit) - rehearse a timed walkthrough and export a team run of show. [Live planner](https://skdas20.github.io/hackathon-demo-kit/)
 
 ### 🧩 Things I've built
 
