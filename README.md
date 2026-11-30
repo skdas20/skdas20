@@ -125,6 +125,7 @@ Contributions welcome: each repo has [`good first issue`s](https://github.com/se
 - [Research Handoff Kit](https://github.com/skdas20/research-handoff-kit) - compare research input files locally using SHA-256 manifests. [Live tool](https://skdas20.github.io/research-handoff-kit/)
 - [First PR Practice Lab](https://github.com/skdas20/first-pr-practice-lab) - Practice reading a failing test and writing a small patch. [Live demo](https://skdas20.github.io/first-pr-practice-lab/)
 - [Tutor Practice Pack Builder](https://github.com/skdas20/tutor-practice-pack-builder) - Build a printable worksheet and a separate answer key. [Live demo](https://skdas20.github.io/tutor-practice-pack-builder/)
+- [Claim-Source Ledger](https://github.com/skdas20/claim-source-ledger) - Track claims, source passages, and human review status. [Live demo](https://skdas20.github.io/claim-source-ledger/)
 
 ### 🧩 Things I've built
 
