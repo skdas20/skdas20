@@ -132,6 +132,7 @@ Contributions welcome: each repo has [`good first issue`s](https://github.com/se
 - [Meeting Decision Log](https://github.com/skdas20/meeting-decision-log) - Turn structured meeting notes into a decision log with owners and due dates for follow-up actions. [Live demo](https://skdas20.github.io/meeting-decision-log/)
 - [Rubric Scorecard](https://github.com/skdas20/rubric-scorecard) - Build a weighted rubric scorecard from levels you choose and see how each criterion contributes. [Live demo](https://skdas20.github.io/rubric-scorecard/)
 - [Release Notes Workbench](https://github.com/skdas20/release-notes-workbench) - Group reviewed change entries into a changelog with explicit breaking changes and linked pull requests. [Live demo](https://skdas20.github.io/release-notes-workbench/)
+- [Experiment Metrics Comparator](https://github.com/skdas20/experiment-metrics-comparator) - Compare paired baseline and candidate scores by observation ID before writing an experiment summary. [Live demo](https://skdas20.github.io/experiment-metrics-comparator/)
 
 ### 🧩 Things I've built
 
