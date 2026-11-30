@@ -115,6 +115,10 @@ I like problems where correctness matters: a regex that goes super-linear, a log
 
 Contributions welcome: each repo has [`good first issue`s](https://github.com/search?q=user%3Askdas20+label%3A%22good+first+issue%22+state%3Aopen&type=issues).
 
+### Open-source templates
+
+- [Next.js Developer Portfolio Template](https://github.com/skdas20/nextjs-developer-portfolio-template) - one config file, dark mode, and an optional merged PR feed. [Live demo](https://skdas20.github.io/nextjs-developer-portfolio-template/)
+
 ### 🧩 Things I've built
 
 | Project | What it is | Stack |
