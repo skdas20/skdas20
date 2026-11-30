@@ -130,6 +130,7 @@ Contributions welcome: each repo has [`good first issue`s](https://github.com/se
 - [README Anchor Checker](https://github.com/skdas20/readme-anchor-checker) - Check same-page links in GitHub Markdown and find anchors that have no matching heading. [Live demo](https://skdas20.github.io/readme-anchor-checker/)
 - [CSV Schema Inspector](https://github.com/skdas20/csv-schema-inspector) - Inspect CSV headers, row widths, missing values, and probable column types in your browser. [Live demo](https://skdas20.github.io/csv-schema-inspector/)
 - [Meeting Decision Log](https://github.com/skdas20/meeting-decision-log) - Turn structured meeting notes into a decision log with owners and due dates for follow-up actions. [Live demo](https://skdas20.github.io/meeting-decision-log/)
+- [Rubric Scorecard](https://github.com/skdas20/rubric-scorecard) - Build a weighted rubric scorecard from levels you choose and see how each criterion contributes. [Live demo](https://skdas20.github.io/rubric-scorecard/)
 
 ### 🧩 Things I've built
 
