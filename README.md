@@ -120,6 +120,7 @@ Contributions welcome: each repo has [`good first issue`s](https://github.com/se
 - [Next.js Developer Portfolio Template](https://github.com/skdas20/nextjs-developer-portfolio-template) - one config file, dark mode, and an optional merged PR feed. [Live demo](https://skdas20.github.io/nextjs-developer-portfolio-template/)
 - [Quant Research Starter](https://github.com/skdas20/quant-research-starter) - Python backtests, a local NSE loader, and risk notebooks. [Live demo](https://skdas20.github.io/quant-research-starter/)
 - [FastAPI RAG Starter](https://github.com/skdas20/fastapi-rag-starter) - local retrieval, source citations, and pluggable providers. [Live demo](https://skdas20.github.io/fastapi-rag-starter/)
+- [GitHub Profile README Kit](https://github.com/skdas20/github-profile-readme-kit) - four copyable Markdown layouts. [Live gallery](https://skdas20.github.io/github-profile-readme-kit/)
 
 ### 🧩 Things I've built
 
