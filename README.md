@@ -126,6 +126,7 @@ Contributions welcome: each repo has [`good first issue`s](https://github.com/se
 - [First PR Practice Lab](https://github.com/skdas20/first-pr-practice-lab) - Practice reading a failing test and writing a small patch. [Live demo](https://skdas20.github.io/first-pr-practice-lab/)
 - [Tutor Practice Pack Builder](https://github.com/skdas20/tutor-practice-pack-builder) - Build a printable worksheet and a separate answer key. [Live demo](https://skdas20.github.io/tutor-practice-pack-builder/)
 - [Claim-Source Ledger](https://github.com/skdas20/claim-source-ledger) - Track claims, source passages, and human review status. [Live demo](https://skdas20.github.io/claim-source-ledger/)
+- [Job Application Evidence Kit](https://github.com/skdas20/job-application-evidence-kit) - Map job requirements to real evidence and spot gaps. [Live demo](https://skdas20.github.io/job-application-evidence-kit/)
 
 ### 🧩 Things I've built
 
