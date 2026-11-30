@@ -133,6 +133,7 @@ Contributions welcome: each repo has [`good first issue`s](https://github.com/se
 - [Rubric Scorecard](https://github.com/skdas20/rubric-scorecard) - Build a weighted rubric scorecard from levels you choose and see how each criterion contributes. [Live demo](https://skdas20.github.io/rubric-scorecard/)
 - [Release Notes Workbench](https://github.com/skdas20/release-notes-workbench) - Group reviewed change entries into a changelog with explicit breaking changes and linked pull requests. [Live demo](https://skdas20.github.io/release-notes-workbench/)
 - [Experiment Metrics Comparator](https://github.com/skdas20/experiment-metrics-comparator) - Compare paired baseline and candidate scores by observation ID before writing an experiment summary. [Live demo](https://skdas20.github.io/experiment-metrics-comparator/)
+- [Reproducible Bug Report](https://github.com/skdas20/reproducible-bug-report) - Build a bug report with numbered steps, expected and actual behavior, and an environment description. [Live demo](https://skdas20.github.io/reproducible-bug-report/)
 
 ### 🧩 Things I've built
 
