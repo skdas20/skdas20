@@ -123,6 +123,7 @@ Contributions welcome: each repo has [`good first issue`s](https://github.com/se
 - [GitHub Profile README Kit](https://github.com/skdas20/github-profile-readme-kit) - four copyable Markdown layouts. [Live gallery](https://skdas20.github.io/github-profile-readme-kit/)
 - [Hackathon Demo Kit](https://github.com/skdas20/hackathon-demo-kit) - rehearse a timed walkthrough and export a team run of show. [Live planner](https://skdas20.github.io/hackathon-demo-kit/)
 - [Research Handoff Kit](https://github.com/skdas20/research-handoff-kit) - compare research input files locally using SHA-256 manifests. [Live tool](https://skdas20.github.io/research-handoff-kit/)
+- [First PR Practice Lab](https://github.com/skdas20/first-pr-practice-lab) - Practice reading a failing test and writing a small patch. [Live demo](https://skdas20.github.io/first-pr-practice-lab/)
 
 ### 🧩 Things I've built
 
