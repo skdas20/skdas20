@@ -117,23 +117,36 @@ Contributions welcome: each repo has [`good first issue`s](https://github.com/se
 
 ### Open-source templates
 
-- [Next.js Developer Portfolio Template](https://github.com/skdas20/nextjs-developer-portfolio-template) - one config file, dark mode, and an optional merged PR feed. [Live demo](https://skdas20.github.io/nextjs-developer-portfolio-template/)
-- [Quant Research Starter](https://github.com/skdas20/quant-research-starter) - Python backtests, a local NSE loader, and risk notebooks. [Live demo](https://skdas20.github.io/quant-research-starter/)
-- [FastAPI RAG Starter](https://github.com/skdas20/fastapi-rag-starter) - local retrieval, source citations, and pluggable providers. [Live demo](https://skdas20.github.io/fastapi-rag-starter/)
-- [GitHub Profile README Kit](https://github.com/skdas20/github-profile-readme-kit) - four copyable Markdown layouts. [Live gallery](https://skdas20.github.io/github-profile-readme-kit/)
-- [Hackathon Demo Kit](https://github.com/skdas20/hackathon-demo-kit) - rehearse a timed walkthrough and export a team run of show. [Live planner](https://skdas20.github.io/hackathon-demo-kit/)
-- [Research Handoff Kit](https://github.com/skdas20/research-handoff-kit) - compare research input files locally using SHA-256 manifests. [Live tool](https://skdas20.github.io/research-handoff-kit/)
+Pick a starting point below. Each template has a live example, and the issue tracker lists ways to contribute.
+
+#### Build and ship software
+
 - [First PR Practice Lab](https://github.com/skdas20/first-pr-practice-lab) - Practice reading a failing test and writing a small patch. [Live demo](https://skdas20.github.io/first-pr-practice-lab/)
-- [Tutor Practice Pack Builder](https://github.com/skdas20/tutor-practice-pack-builder) - Build a printable worksheet and a separate answer key. [Live demo](https://skdas20.github.io/tutor-practice-pack-builder/)
-- [Claim-Source Ledger](https://github.com/skdas20/claim-source-ledger) - Track claims, source passages, and human review status. [Live demo](https://skdas20.github.io/claim-source-ledger/)
-- [Job Application Evidence Kit](https://github.com/skdas20/job-application-evidence-kit) - Map job requirements to real evidence and spot gaps. [Live demo](https://skdas20.github.io/job-application-evidence-kit/)
+- [Next.js Developer Portfolio Template](https://github.com/skdas20/nextjs-developer-portfolio-template) - one config file, dark mode, and an optional merged PR feed. [Live demo](https://skdas20.github.io/nextjs-developer-portfolio-template/)
+- [FastAPI RAG Starter](https://github.com/skdas20/fastapi-rag-starter) - local retrieval, source citations, and pluggable providers. [Live demo](https://skdas20.github.io/fastapi-rag-starter/)
+- [Hackathon Demo Kit](https://github.com/skdas20/hackathon-demo-kit) - rehearse a timed walkthrough and export a team run of show. [Live planner](https://skdas20.github.io/hackathon-demo-kit/)
 - [README Anchor Checker](https://github.com/skdas20/readme-anchor-checker) - Check same-page links in GitHub Markdown and find anchors that have no matching heading. [Live demo](https://skdas20.github.io/readme-anchor-checker/)
-- [CSV Schema Inspector](https://github.com/skdas20/csv-schema-inspector) - Inspect CSV headers, row widths, missing values, and probable column types in your browser. [Live demo](https://skdas20.github.io/csv-schema-inspector/)
-- [Meeting Decision Log](https://github.com/skdas20/meeting-decision-log) - Turn structured meeting notes into a decision log with owners and due dates for follow-up actions. [Live demo](https://skdas20.github.io/meeting-decision-log/)
-- [Rubric Scorecard](https://github.com/skdas20/rubric-scorecard) - Build a weighted rubric scorecard from levels you choose and see how each criterion contributes. [Live demo](https://skdas20.github.io/rubric-scorecard/)
-- [Release Notes Workbench](https://github.com/skdas20/release-notes-workbench) - Group reviewed change entries into a changelog with explicit breaking changes and linked pull requests. [Live demo](https://skdas20.github.io/release-notes-workbench/)
-- [Experiment Metrics Comparator](https://github.com/skdas20/experiment-metrics-comparator) - Compare paired baseline and candidate scores by observation ID before writing an experiment summary. [Live demo](https://skdas20.github.io/experiment-metrics-comparator/)
 - [Reproducible Bug Report](https://github.com/skdas20/reproducible-bug-report) - Build a bug report with numbered steps, expected and actual behavior, and an environment description. [Live demo](https://skdas20.github.io/reproducible-bug-report/)
+- [Release Notes Workbench](https://github.com/skdas20/release-notes-workbench) - Group reviewed change entries into a changelog with explicit breaking changes and linked pull requests. [Live demo](https://skdas20.github.io/release-notes-workbench/)
+
+#### Run and share research
+
+- [Quant Research Starter](https://github.com/skdas20/quant-research-starter) - Python backtests, a local NSE loader, and risk notebooks. [Live demo](https://skdas20.github.io/quant-research-starter/)
+- [Research Handoff Kit](https://github.com/skdas20/research-handoff-kit) - compare research input files locally using SHA-256 manifests. [Live tool](https://skdas20.github.io/research-handoff-kit/)
+- [CSV Schema Inspector](https://github.com/skdas20/csv-schema-inspector) - Inspect CSV headers, row widths, missing values, and probable column types in your browser. [Live demo](https://skdas20.github.io/csv-schema-inspector/)
+- [Experiment Metrics Comparator](https://github.com/skdas20/experiment-metrics-comparator) - Compare paired baseline and candidate scores by observation ID before writing an experiment summary. [Live demo](https://skdas20.github.io/experiment-metrics-comparator/)
+- [Claim-Source Ledger](https://github.com/skdas20/claim-source-ledger) - Track claims, source passages, and human review status. [Live demo](https://skdas20.github.io/claim-source-ledger/)
+
+#### Teach and assess
+
+- [Tutor Practice Pack Builder](https://github.com/skdas20/tutor-practice-pack-builder) - Build a printable worksheet and a separate answer key. [Live demo](https://skdas20.github.io/tutor-practice-pack-builder/)
+- [Rubric Scorecard](https://github.com/skdas20/rubric-scorecard) - Build a weighted rubric scorecard from levels you choose and see how each criterion contributes. [Live demo](https://skdas20.github.io/rubric-scorecard/)
+
+#### Coordinate work and prepare applications
+
+- [Meeting Decision Log](https://github.com/skdas20/meeting-decision-log) - Turn structured meeting notes into a decision log with owners and due dates for follow-up actions. [Live demo](https://skdas20.github.io/meeting-decision-log/)
+- [Job Application Evidence Kit](https://github.com/skdas20/job-application-evidence-kit) - Map job requirements to real evidence and spot gaps. [Live demo](https://skdas20.github.io/job-application-evidence-kit/)
+- [GitHub Profile README Kit](https://github.com/skdas20/github-profile-readme-kit) - four copyable Markdown layouts. [Live gallery](https://skdas20.github.io/github-profile-readme-kit/)
 
 ### 🧩 Things I've built
 
